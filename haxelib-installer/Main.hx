@@ -107,6 +107,9 @@ class Main
             }
         }
 
+        Sys.println('Setting up repo...');
+        Sys.command('haxelib newrepo');
+
         Sys.println("Installing haxelib dependencies...");
         for (lib in haxelibs)
             installLibrary(lib.name, lib.vers);

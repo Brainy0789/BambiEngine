@@ -3,7 +3,7 @@
 
 	<!-- _________________________ Application Settings _________________________ -->
 
-	<app title="FNF: Bambi Engine" file="BambiEngine" packageName="brainy7890.bambiengine" package="brainy7890.bambiengine" main="Main" version="0.1.0" company="Brainy7890"/>
+	<app title="Dave and Bambi: Bambi Engine" file="BambiEngine" packageName="brainy7890.bambiengine" package="brainy7890.bambiengine" main="Main" version="0.1.0" company="Brainy7890"/>
 	<app preloader="flixel.system.FlxPreloader"/>
 	<set name="SWF_VERSION" value="11.8"/>
 
@@ -41,6 +41,7 @@
 	<assets path='art/readme.txt' rename='PLEASE READ.txt' />
 	<assets path='art/icons' rename='icons' embed='true'/>
 	<assets path="assets/fonts" embed='true'/>
+	<assets path="modList.txt"/>
 
 	<define name="SHADERS_ENABLED"/>
 	<define name="PRELOAD_ALL" unless="web" />
