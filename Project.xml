@@ -3,7 +3,7 @@
 
 	<!-- _________________________ Application Settings _________________________ -->
 
-	<app title="VS. Dave and Bambi" file="VsDave" packageName="dnbteam.daveandbambi" package="dnbteam.daveandbambi" main="Main" version="1.0.7" company="dnbteam"/>
+	<app title="FNF: Bambi Engine" file="BambiEngine" packageName="brainy7890.bambiengine" package="brainy7890.bambiengine" main="Main" version="0.1.0" company="Brainy7890"/>
 	<app preloader="flixel.system.FlxPreloader"/>
 	<set name="SWF_VERSION" value="11.8"/>
 
@@ -105,8 +105,8 @@
 	<haxedef name="openfl-enable-handle-error" />
 	
 	<!-- No Dead Code Elimination -->
-	<haxeflag name="-dce no" />
-
+	<haxeflag name="-dce full" if='debug'/>
+	<haxeflag name="-dce no" else='debug'/>
 
 	<setenv name="next"/>
 	

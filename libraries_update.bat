@@ -1,2 +1,0 @@
-hmm update
-pause

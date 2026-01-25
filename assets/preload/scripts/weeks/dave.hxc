@@ -1,0 +1,4 @@
+class DaveWeek extends Week
+{
+    super('dave');
+}
