@@ -47,10 +47,10 @@ pause_Exit to menu==Exit To Menu
 pause_No Miss Mode==No Miss Mode
 pause_Skip Dialogue==Skip Dialogue
 
-pause_composersText==Composers
-pause_artistsText==Artists
-pause_chartersText==Charters
-pause_codersText==Coders
+pause_composersText==Composer(s)
+pause_artistsText==Artist(s)
+pause_chartersText==Charter(s)
+pause_codersText==Coder(s)
 
 
 // Story Mode State //

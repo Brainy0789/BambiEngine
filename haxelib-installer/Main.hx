@@ -72,6 +72,7 @@ class Main
     // ---------- deps ----------
 
     static var haxelibs:Array<Haxelib> = [
+        { name: 'lime', vers: '8.2.2' },
         { name: 'flixel', vers: '6.1.0' },
         { name: 'flixel-addons', vers: '3.3.2' },
         { name: 'flixel-ui', vers: '2.6.4' },
@@ -90,7 +91,8 @@ class Main
         { name: 'json2object', url: 'https://github.com/FunkinCrew/json2object.git', ref: 'a8c26f18463c98da32f744c214fe02273e1823fa' },
         { name: 'thx.core', url: 'https://github.com/fponticelli/thx.core.git', ref: 'master' },
         { name: 'jsonpatch', url: 'https://github.com/EliteMasterEric/jsonpatch.git', ref: 'f9b83215acd586dc28754b4ae7f69d4c06c3b4d3' },
-        { name: 'jsonpath', url: 'https://github.com/EliteMasterEric/jsonpath.git', ref: '7a24193717b36393458c15c0435bb7c4470ecdda' }
+        { name: 'jsonpath', url: 'https://github.com/EliteMasterEric/jsonpath.git', ref: '7a24193717b36393458c15c0435bb7c4470ecdda' },
+        { name: 'linc_luajit', url: 'https://github.com/superpowers04/linc_luajit', ref: '1906c4a96f6bb6df66562b3f24c62f4c5bba14a7'}
     ];
 
     // ---------- commands ----------

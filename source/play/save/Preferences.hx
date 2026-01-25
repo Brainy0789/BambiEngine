@@ -25,6 +25,7 @@ class Preferences
 	public static var defaults(default, null):Map<String, Any> =
 	[
 		'downscroll' => false,
+		'middlescroll' => false,
 		'ghostTapping' => true,
 		'cutscenes' => true,
 
@@ -129,6 +130,19 @@ class Preferences
 	}
 
 	static function get_downscroll():Bool
+		return save?.data?.downscroll;
+
+	public static var middlescroll(get, set):Bool;
+
+	static function set_middlescroll(value:Bool):Bool
+	{
+		save.data.downscroll = value;
+		save.flush();
+		onPreferenceChanged.dispatch('downscroll', value);
+		return value;
+	}
+
+	static function get_middlescroll():Bool
 		return save?.data?.downscroll;
 
 	/**

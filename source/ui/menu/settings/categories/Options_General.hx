@@ -21,6 +21,18 @@ class Options_General extends SettingsCategory
 		list.push(checkbox_downscroll);
 		add(checkbox_downscroll);
 
+		var checkbox_middlescroll = new CheckboxOption(400, 300, {
+			name: 'Middlescroll',
+			description: 'Centers your notes.',
+			callback: function(value:Bool)
+			{
+				Preferences.middlescroll = value;
+			}
+		});
+		checkbox_middlescroll.setChecked(Preferences.middlescroll, false, true);
+		list.push(checkbox_middlescroll);
+		add(checkbox_middlescroll);
+
 		var checkbox_ghostTapping = new CheckboxOption(400, 400, {
 			name: LanguageManager.getTextString('settings_general_ghostTapping'),
 			description: LanguageManager.getTextString('settings_general_ghostTapping_description'),

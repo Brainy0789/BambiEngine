@@ -1319,9 +1319,11 @@ class PlayState extends MusicBeatState
 		dadStrums.generateNotes(currentChart.notes);
 		add(dadStrums);
 		dadStrums.onNoteSpawn.add(onStrumlineNoteSpawn);
+		if (Preferences.middlescroll) dadStrums.alpha = 0;
 
 		playerStrums = new Strumline({isPlayer: true, noteStyle: boyfriend.skins.get('noteSkin'), scrollType: scrollType, showStrums: false});
 		playerStrums.x = FlxG.width - playerStrums.width - 100;
+		if (Preferences.middlescroll) playerStrums.x -= 276;
 		playerStrums.cameras = [camHUD];
 		playerStrums.generateNotes(currentChart.notes);
 		add(playerStrums);

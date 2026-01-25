@@ -31,7 +31,7 @@ class Main extends Sprite
 
 	public static var fps:FPSDisplay;
 
-	public static var applicationName:String = "VS. Dave and Bambi";
+	public static var applicationName:String = "Dave and Bambi: Bambi Engine";
 
 	public static function main():Void
 	{
