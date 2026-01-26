@@ -8,6 +8,7 @@ A fork of Dave engine focused on making modding easier.
 ## Planned features
 
 - Lua Support!
+- Custom State and Substate support via HScript!
 - QoL Features!
 - Reimplemented songs from 3.0!
 - Easier to add songs!
