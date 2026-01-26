@@ -198,6 +198,7 @@ settings_ui_timerType_timeElapsedLeft==Elapsed + Left
 settings_ui_warnings==Gimmick Warnings
 settings_ui_warnings_description==Toggles warnings shown on songs with gimmicks.
 
+
 // WINDOW
 settings_category_window==Window
 

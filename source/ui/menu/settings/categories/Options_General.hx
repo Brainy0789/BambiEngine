@@ -9,43 +9,9 @@ class Options_General extends SettingsCategory
 {
 	public override function init()
 	{
-		var checkbox_downscroll = new CheckboxOption(400, 300, {
-			name: LanguageManager.getTextString('settings_general_downscroll'),
-			description: LanguageManager.getTextString('settings_general_downscroll_description'),
-			callback: function(value:Bool)
-			{
-				Preferences.downscroll = value;
-			}
-		});
-		checkbox_downscroll.setChecked(Preferences.downscroll, false, true);
-		list.push(checkbox_downscroll);
-		add(checkbox_downscroll);
+		var objY = 300;
 
-		var checkbox_middlescroll = new CheckboxOption(400, 300, {
-			name: 'Middlescroll',
-			description: 'Centers your notes.',
-			callback: function(value:Bool)
-			{
-				Preferences.middlescroll = value;
-			}
-		});
-		checkbox_middlescroll.setChecked(Preferences.middlescroll, false, true);
-		list.push(checkbox_middlescroll);
-		add(checkbox_middlescroll);
-
-		var checkbox_ghostTapping = new CheckboxOption(400, 400, {
-			name: LanguageManager.getTextString('settings_general_ghostTapping'),
-			description: LanguageManager.getTextString('settings_general_ghostTapping_description'),
-			callback: function(value:Bool)
-			{
-				Preferences.ghostTapping = value;
-			}
-		});
-		checkbox_ghostTapping.setChecked(Preferences.ghostTapping, false, true);
-		list.push(checkbox_ghostTapping);
-		add(checkbox_ghostTapping);
-
-		var checkbox_cutscenes = new CheckboxOption(400, 500, {
+		var checkbox_cutscenes = new CheckboxOption(400, objY, {
 			name: LanguageManager.getTextString('settings_general_cutscenes'),
 			description: LanguageManager.getTextString('settings_general_cutscenes_description'),
 			callback: function(value:Bool)
@@ -56,8 +22,10 @@ class Options_General extends SettingsCategory
 		checkbox_cutscenes.setChecked(Preferences.cutscenes, false, true);
 		list.push(checkbox_cutscenes);
 		add(checkbox_cutscenes);
+		
+		objY += 100;
 
-		var option_keybinds = new CallbackOption(400, 600, {
+		var option_keybinds = new CallbackOption(400, objY, {
 			name: LanguageManager.getTextString('settings_general_keybinds'),
 			description: LanguageManager.getTextString('settings_general_keybinds_description'),
 			callback: function()

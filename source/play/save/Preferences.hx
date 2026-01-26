@@ -65,7 +65,7 @@ class Preferences
 	public static function init()
 	{
 		save = new FlxSave();
-		save.bind('preferences', 'dnbteam');
+		save.bind('preferences', 'brainy7890');
 		
 		// Make sure the data isn't broken.
 		if (save.data == null)
@@ -85,7 +85,7 @@ class Preferences
 		{
 			if (save.data == null)
 			{
-				save.bind('preferences', 'dnbteam');
+				save.bind('preferences', 'brainy7890');
 				save.flush();
 			}
 

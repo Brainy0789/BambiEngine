@@ -24,7 +24,7 @@ class KeybindPrefs
 	public static function saveControls()
 	{
 		var controlsSave:FlxSave = new FlxSave();
-		controlsSave.bind('controls', 'dnbteam');
+		controlsSave.bind('controls', 'brainy7890');
 		controlsSave.data.keybinds = keybinds;
 		controlsSave.flush();
 	}
@@ -32,7 +32,7 @@ class KeybindPrefs
 	public static function loadControls()
 	{
 		var controlsSave:FlxSave = new FlxSave();
-		controlsSave.bind('controls', 'dnbteam');
+		controlsSave.bind('controls', 'brainy7890');
 		if (controlsSave != null)
 		{
 			keybinds = controlsSave?.data?.keybinds ?? new Map<String, Array<FlxKey>>();

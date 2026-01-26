@@ -45,6 +45,7 @@ class SettingsMenu extends FlxSubState
 	 */
 	final categoryMap:Map<String, Class<SettingsCategory>> = [
 		'general' => Options_General,
+		'notes' => Options_Notes,
 		'accessibility' => Options_Accessibility,
 		'window' => Options_Window,
 		'audio' => Options_Audio,
@@ -55,7 +56,7 @@ class SettingsMenu extends FlxSubState
 	/**
 	 * The ids of all of the categories.
 	 */
-	final categories:Array<String> = ['general', 'accessibility', 'window', 'audio', 'ui', 'misc'];
+	final categories:Array<String> = ['general', 'notes', 'accessibility', 'window', 'audio', 'ui', 'misc'];
 	
 	/**
 	 * The current state of the menu. This can either be you selecting a setting category, or you changing a setting from a category.

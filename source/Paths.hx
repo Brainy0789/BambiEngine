@@ -453,6 +453,17 @@ class Paths
 	}
 
 	/**
+	 * Retrieves the asset path for an Lua file.
+	 * @param key The relative path for the script file.
+	 * @param library The library the script file is at.
+	 * @return The script asset path.
+	 */
+	public static inline function luaScript(key:String, ?library:String):String
+	{
+		return getPath('data/scripts/${key}', TEXT, library);
+	}
+
+	/**
 	 * Retrieves the asset path for a glsl frag file.
 	 * @param key The key for the frag file.
 	 * @param library The library the frag file is at.

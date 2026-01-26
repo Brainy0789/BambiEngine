@@ -1319,11 +1319,14 @@ class PlayState extends MusicBeatState
 		dadStrums.generateNotes(currentChart.notes);
 		add(dadStrums);
 		dadStrums.onNoteSpawn.add(onStrumlineNoteSpawn);
-		if (Preferences.middlescroll) dadStrums.alpha = 0;
 
 		playerStrums = new Strumline({isPlayer: true, noteStyle: boyfriend.skins.get('noteSkin'), scrollType: scrollType, showStrums: false});
 		playerStrums.x = FlxG.width - playerStrums.width - 100;
-		if (Preferences.middlescroll) playerStrums.x -= 276;
+		if (Preferences.middlescroll)
+		{
+			dadStrums.visible = false;
+			playerStrums.x -= 320;
+		}
 		playerStrums.cameras = [camHUD];
 		playerStrums.generateNotes(currentChart.notes);
 		add(playerStrums);
@@ -1369,7 +1372,13 @@ class PlayState extends MusicBeatState
 		var char:Character = this.playerType == PLAYER ? dad : boyfriend;
 
 		timer = new HudTimer(0, char, this.scrollType, char.skins.get('noteSkin'));
-		timer.screenCenter(X);
+		if (Preferences.middlescroll)
+		{
+			timer.x = FlxG.width - timer.width - 35;
+			timer.y = playerStrums.y - 25;
+		}
+		else
+			timer.screenCenter(X);
 		timer.alpha = 0.001;
 		timer.cameras = [camHUD];
 		add(timer);

@@ -119,13 +119,13 @@ class Options_Misc extends SettingsCategory
 					for (save in ['funkin', 'controls', 'preferences'])
 					{
 						var saveFile:FlxSave = new FlxSave();
-						saveFile.bind(save, 'dnbteam');
+						saveFile.bind(save, 'brainy7890');
 						saveFile.erase();
 						saveFile.close();
 					}
 					FlxG.save.erase();
 					FlxG.save.flush();
-					FlxG.save.bind('funkin', 'dnbteam');
+					FlxG.save.bind('funkin', 'brainy7890');
 
 					SoundController.music.stop();
 
