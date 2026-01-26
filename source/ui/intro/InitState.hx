@@ -43,7 +43,7 @@ class InitState extends FlxUIState
 	public override function create()
 	{
 		// Bind the save data to the correct path.
-		FlxG.save.bind('funkin', 'Brainy7890');
+		FlxG.save.bind('funkin', 'BambiEngine');
 
 		// Sets sprites to be automatically antialiased when created.
 		FlxSprite.defaultAntialiasing = true;

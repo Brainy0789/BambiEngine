@@ -125,7 +125,7 @@ class Options_Misc extends SettingsCategory
 					}
 					FlxG.save.erase();
 					FlxG.save.flush();
-					FlxG.save.bind('funkin', 'brainy7890');
+					FlxG.save.bind('funkin', 'BambiEngine');
 
 					SoundController.music.stop();
 

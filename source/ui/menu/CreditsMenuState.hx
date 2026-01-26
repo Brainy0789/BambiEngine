@@ -37,12 +37,16 @@ class CreditsMenuState extends MusicBeatState
     var versionText:FlxText;
     var devTeamText:FlxText;
     
+    var bambiGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var developersGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var contributorsGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var translatorsGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var menuBackgroundGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var specialThanksGroup:FlxSpriteGroup = new FlxSpriteGroup();
     var playtestersGroup:FlxSpriteGroup = new FlxSpriteGroup();
+
+    // BAMBI ENGINE //
+    var brainy7890:CreditsPerson;
 
     // DEVELOPERS //
 
@@ -160,6 +164,13 @@ class CreditsMenuState extends MusicBeatState
         buildMenuBackgroundGroup();
         buildPlaytesters();
     }
+
+    /*function buildBambiEngine():Void
+    {
+        bambiGroup = new FlxSpriteGroup();
+        developersGroup.y = 25;
+        add(developersGroup);
+    }*/
 
     function buildDevelopers():Void
     {
