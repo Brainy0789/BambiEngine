@@ -37,12 +37,11 @@ class Main
     public static function installLibrary(
         name:String,
         vers:String = null,
-        skipDependencies:Bool = true
     )
     {
         var cmd = 'haxelib install $name';
         if (vers != null) cmd += ' $vers';
-        if (skipDependencies) cmd += ' --skip-dependencies';
+        cmd += ' --quiet';
         cmd += ' --always';
 
         Sys.println(cmd);
