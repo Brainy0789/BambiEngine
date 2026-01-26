@@ -13,4 +13,6 @@ A fork of Dave engine focused on making modding easier.
 - Reimplemented songs from 3.0!
 - Easier to add songs!
 - Reimplemented chart editor!
+- Editors!
+- Stage Editor!
 - And more...
