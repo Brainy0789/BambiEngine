@@ -66,6 +66,7 @@ import util.MathUtil;
 import util.TweenUtil;
 import util.tools.Preloader;
 import api.Discord.DiscordClient;
+import scripting.lua.*;
 
 /**
  * The parameters used to initalize PlayState.
@@ -636,6 +637,9 @@ class PlayState extends MusicBeatState
 
 	override public function create():Void
 	{
+		LuaManager.addInstance('test');
+		LuaManager.executeFromInstance('test', 'script');
+
 		SoundController?.music?.stop();
 		Cursor.visible = false;
 
@@ -646,6 +650,7 @@ class PlayState extends MusicBeatState
 		FlxG.worldBounds.set(0, 0, FlxG.width, FlxG.height);
 		FlxG.fixedTimestep = false;
 
+		LuaManager.triggerAll('onCreate');
 		createCameras();
 		initPreferences();
 		initalizeSongData();
@@ -662,10 +667,12 @@ class PlayState extends MusicBeatState
 		prepareSong();
 
 		super.create();
+		LuaManager.triggerAll('onCreatePost');
 	}
 
 	override public function update(elapsed:Float):Void
 	{
+		LuaManager.triggerAll('onUpdate', [elapsed]);
 		super.update(elapsed);
 
 		elapsedtime += elapsed;
@@ -808,10 +815,13 @@ class PlayState extends MusicBeatState
 		
 		handleInputs();
 		processNotes(elapsed);
+
+		LuaManager.triggerAll('onUpdatePost', [elapsed]);
 	}
 
 	override function destroy():Void
 	{
+		LuaManager.triggerAll('onDestroy');
 		performCleanup();
 		
 		super.destroy();
@@ -823,6 +833,7 @@ class PlayState extends MusicBeatState
 	 */
 	override function stepHit(step:Int):Bool
 	{
+		LuaManager.triggerAll('onStepHit', [step]);
 		if (!super.stepHit(step))
 			return false;
 		
@@ -849,6 +860,7 @@ class PlayState extends MusicBeatState
 	 */
 	override function beatHit(beat:Int):Bool
 	{
+		LuaManager.triggerAll('onBeatHit', [beat]);
 		if (!super.beatHit(beat))
 			return false;
 
@@ -884,6 +896,8 @@ class PlayState extends MusicBeatState
 	 */
 	override function measureHit(measure:Int):Bool
 	{
+		LuaManager.triggerAll('onMeasureHit', [measure]);
+		LuaManager.triggerAll('onSectionHit', [measure]);
 		if (!super.measureHit(measure))
 			return false;
 

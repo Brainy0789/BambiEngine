@@ -82,6 +82,9 @@ class Main extends Sprite
 		game._customSoundTray = GameSoundTray;
 
 		addChild(game);
+		#if debug
+		flixel.addons.studio.FlxStudio.create();
+		#end
 		addChild(fps);
 	}
 }

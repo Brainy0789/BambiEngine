@@ -67,7 +67,7 @@ class Paths
 	 * @param type The OpenFL asset type of the file.
 	 * @param library The library of the file, normally defaults to either the preload, or shared path.
 	 */
-	static function getPath(file:String, type:AssetType, library:Null<String>)
+	public static function getPath(file:String, type:AssetType, library:Null<String>)
 	{
 		if (library != null)
 		{
@@ -458,9 +458,9 @@ class Paths
 	 * @param library The library the script file is at.
 	 * @return The script asset path.
 	 */
-	public static inline function luaScript(key:String, ?library:String):String
+	public static inline function lua(key:String, ?library:String):String
 	{
-		return getPath('data/scripts/${key}', TEXT, library);
+		return getPath('data/scripts/lua/${key}', TEXT, library);
 	}
 
 	/**
