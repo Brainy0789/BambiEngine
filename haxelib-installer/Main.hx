@@ -37,11 +37,12 @@ class Main
     public static function installLibrary(
         name:String,
         vers:String = null,
+        skipDependencies:Bool = true
     )
     {
         var cmd = 'haxelib install $name';
         if (vers != null) cmd += ' $vers';
-        cmd += ' --quiet';
+        if (skipDependencies) cmd += ' --quiet';
         cmd += ' --always';
 
         Sys.println(cmd);
@@ -77,11 +78,11 @@ class Main
         { name: 'flixel-ui', vers: '2.6.4' },
         { name: 'openfl', vers: '9.4.1' },
         { name: 'hxvlc', vers: '2.2.2' },
-        { name: 'hxdiscord_rpc', vers: '1.3.0' }
+        { name: 'hxdiscord_rpc', vers: '1.3.0' },
+        { name: 'hxcpp', vers: '4.3.2'}
     ];
 
     static var gitlibs:Array<Gitlib> = [
-        { name: 'hxcpp', url: 'https://github.com/FunkinCrew/hxcpp.git', ref: 'main' },
         { name: 'grig.audio', url: 'https://gitlab.com/haxe-grig/grig.audio.git', ref: 'main' },
         { name: 'funkin.vis', url: 'https://github.com/T5mpler/funkVis-dnb.git', ref: 'main' },
         { name: 'flxanimate', url: 'https://github.com/Dot-Stuff/flxanimate.git', ref: 'b8970d2e4d875c743abe28e356a15413b1774d94' },
